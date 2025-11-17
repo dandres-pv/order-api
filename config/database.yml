@@ -22,8 +22,8 @@ default: &default
   host: localhost
   port: 5432
 
-  username: dapv
-  password: qwerty123
+  username:
+  password:
 
 
 development:
